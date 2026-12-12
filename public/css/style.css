@@ -1,0 +1,217 @@
+:root {
+    --indigo: #241654;
+    --violeta: #8b5cf6;
+    --lavanda: #f3eeff;
+}
+
+body {
+    background-color: var(--indigo);
+    color: var(--lavanda);
+    font-family: 'Bitter', Georgia, serif;
+}
+
+/* cabecalho */
+.topo {
+    background-color: var(--lavanda);
+}
+
+.topo img {
+    height: 70px;
+}
+
+.topo .nav-link {
+    color: var(--indigo);
+    font-size: 1.125rem;
+    font-weight: 500;
+    padding-left: 0.875rem !important;
+    padding-right: 0.875rem !important;
+}
+
+.topo .nav-link:hover,
+.topo .nav-link.active {
+    color: var(--violeta);
+}
+
+/* titulos */
+.titulo {
+    font-size: 2.75rem;
+    font-weight: 700;
+    line-height: 1.1;
+    color: var(--lavanda);
+}
+
+.titulo span {
+    display: block;
+    color: var(--violeta);
+    text-transform: uppercase;
+}
+
+.chamada {
+    font-size: 2.25rem;
+    font-weight: 500;
+}
+
+.chamada span {
+    color: var(--violeta);
+}
+
+/* cartao */
+.cartao {
+    background-color: var(--lavanda);
+    border-radius: 6px;
+    color: var(--indigo);
+    overflow: hidden;
+}
+
+.cartao-topo {
+    background-color: var(--violeta);
+    color: #fff;
+    font-size: 1.25rem;
+    font-weight: 600;
+    padding: 0.75rem 1.5rem;
+}
+
+.cartao-corpo {
+    padding: 1.5rem;
+}
+
+/* formulario */
+.form-control,
+.form-select {
+    background-color: #fff;
+    border: 1px solid var(--violeta);
+    border-radius: 8px;
+    color: var(--indigo);
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--violeta);
+    box-shadow: 0 0 0 3px var(--violeta);
+}
+
+.form-check-input {
+    border-color: var(--violeta);
+}
+
+.form-check-input:checked {
+    background-color: var(--violeta);
+    border-color: var(--violeta);
+}
+
+.lista-musicas {
+    font-size: 0.875rem;
+    min-width: 220px;
+}
+
+.campo-quantidade {
+    min-width: 90px;
+    width: 110px;
+}
+
+/* tabela */
+.table {
+    --bs-table-bg: #fff;
+    --bs-table-color: var(--indigo);
+    --bs-table-striped-bg: var(--lavanda);
+    --bs-table-striped-color: var(--indigo);
+    --bs-table-hover-bg: var(--lavanda);
+    --bs-table-hover-color: var(--indigo);
+}
+
+.table thead th {
+    background-color: var(--indigo);
+    color: var(--lavanda);
+}
+
+.table a:not(.btn) {
+    color: var(--indigo);
+    font-weight: 600;
+}
+
+/* imagens */
+.miniatura {
+    border-radius: 8px;
+    height: 56px;
+    object-fit: cover;
+    width: 56px;
+}
+
+.imagem-form {
+    border-radius: 8px;
+    max-height: 140px;
+    max-width: 100%;
+}
+
+.sem-imagem {
+    font-size: 0.875rem;
+    white-space: nowrap;
+}
+
+/* botoes */
+.btn-violeta,
+.btn-indigo {
+    border: none;
+    border-radius: 50rem;
+    color: #fff;
+    font-weight: 600;
+    padding: 0.45rem 1.5rem;
+}
+
+.btn-violeta {
+    background-color: var(--violeta);
+}
+
+.btn-indigo {
+    background-color: var(--indigo);
+}
+
+.btn-violeta:hover,
+.btn-violeta:focus {
+    background-color: var(--indigo);
+    color: #fff;
+}
+
+.btn-indigo:hover,
+.btn-indigo:focus {
+    background-color: var(--violeta);
+    color: #fff;
+}
+
+/* rodape */
+.rodape {
+    background-color: var(--violeta);
+}
+
+.rodape a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.rodape a:hover {
+    color: var(--indigo);
+}
+
+.rodape-copia {
+    background-color: var(--lavanda);
+    color: var(--indigo);
+    font-size: 0.875rem;
+    padding: 0.5rem;
+}
+
+.selecao-musicas {
+    max-height: 260px;
+    overflow-y: auto;
+    background-color: #fff;
+    border: 1px solid var(--violeta);
+    border-radius: 0.5rem;
+    padding: 0.75rem 1rem;
+}
+
+.nova-musica {
+    background-color: #fff;
+    border: 1px dashed var(--violeta);
+    border-radius: 0.5rem;
+    padding: 0 1rem 1rem;
+    margin: 0;
+}
